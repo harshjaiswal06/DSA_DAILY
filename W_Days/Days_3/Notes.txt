@@ -1,0 +1,78 @@
+#Mean, Median and Mode
+
+1. Mean (Average)
+Mean is the sum of all elements divided by the total number of elements.
+Mean = sum of all elements/n (average)
+
+
+2. Mode (Most frequent element)
+Mode is the element that appears the maximum number of times in an array.
+
+Important cases:
+- One element occurs most frequently → One mode.
+- Multiple elements share the highest frequency → Multiple modes.
+- All elements are distinct → No unique mode.
+
+
+3.Median (Middle element)
+Median is the middle value of an array.
+
+Important condition
+ The array must be sorted before finding the median
+
+Case 1: Odd number of elements
+- If n is odd.
+- Find the middle index using n/2.
+- Median = arr[n/2].
+
+Case 2:For even n
+-: Middle positions are n/2 and (n/2) + 1.
+-:then take average of these two middle element 
+
+
+
+# for getting a specific decimal place in java 
+ 	
+	.> printf
+		
+		num=12.344;
+		System.out.printf("%.2f",num); // 12.34
+
+
+
+	
+	.>math.round
+
+		num=12.234;
+		
+		result=Math.round(num*100.0)/100.0;
+
+		System.out.println(result);//12.35 will get stored in result
+
+	
+                @working
+			How it works:
+				1. Multiply by 100 → 1234.567
+				2. Round → 1235
+				3. Divide by 100.0 → 12.35
+
+
+
+#type converstion
+
+     .>                      String → int	                  Integer.parseInt()
+				
+			     String → char array	          s.toCharArray
+
+                             int → String                         String.valueOf(num)  // num is the variable  name 
+
+
+
+
+
+
+     .>  What will String.valueOf(25.5) return?
+
+			"25.5" it in string not its ascii value 
+
+
