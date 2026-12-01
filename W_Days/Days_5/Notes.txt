@@ -1,0 +1,10 @@
+Note: Maximum of 3 Numbers
+
+
+- Earlier approach: a > b && b > c (checks only one order).
+
+- Better approach: Assume a is maximum, then compare b and c one by one.
+
+- Use separate if statements to update max.
+
+Key learning: Use a running maximum instead of checking all possible arrangements
