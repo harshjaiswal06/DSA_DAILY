@@ -1,0 +1,7 @@
+  // Inline ArrayList creation and return
+
+       return new ArrayList<>(Arrays.asList(kelvin, fahrenheit));
+
+
+  //Inline Array creation and return
+	return new double[]{kelvin, fahrenheit};
